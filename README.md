@@ -5,7 +5,7 @@ Users can explore bike models, compare products, check details, and contact the 
 
 ## 🔗 Live Preview
 
-- 🚀 [MyBike Demo](https://ogchy.github.io/portfolio_layout_landing-page/#/)
+- 🚀 [Demo Link](https://ogchy.github.io/portfolio_layout_landing-page/#/)
 
 ## 🔗 Design Reference
 
@@ -48,14 +48,14 @@ Users can explore bike models, compare products, check details, and contact the 
     yarn start
 
 ✨ Features
-Responsive Design – Optimized for mobile, tablet, desktop
+ - Responsive Design – Optimized for mobile, tablet, desktop
 
-Burger Menu – Mobile-friendly navigation
+ - Burger Menu – Mobile-friendly navigation
 
-Compare Bikes – Product showcase with descriptions & prices
+ - Compare Bikes – Product showcase with descriptions & prices
 
-Details Section – Features with images & text blocks
+ - Details Section – Features with images & text blocks
 
-Contact Form – Name, email, and message submission
+ - Contact Form – Name, email, and message submission
 
-Favicon Support – Custom site icon
+ - Favicon Support – Custom site icon
